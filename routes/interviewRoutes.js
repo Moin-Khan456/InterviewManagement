@@ -1,6 +1,6 @@
 const express = require('express');
 const router = express.Router();
-const interviewController = require('../controller/interviewController');
+const interviewController = require('../controller/InterviewController');
 
 router.get('/', interviewController.getAllInterviews);
 router.get('/:id', interviewController.getInterviewById);
