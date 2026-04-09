@@ -1,4 +1,4 @@
-const Interview = require('../models/interview.js');
+const Interview = require('../models/Interview');
 
 // Get all interviews for a particular user
 exports.getUserInterviews = async (req, res) => {
